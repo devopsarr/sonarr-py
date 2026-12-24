@@ -96,6 +96,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AddSeriesOptions",
     "AlternateTitleResource",
     "ApplyTags",
@@ -314,6 +321,13 @@ from sonarr.exceptions import ApiValueError as ApiValueError
 from sonarr.exceptions import ApiKeyError as ApiKeyError
 from sonarr.exceptions import ApiAttributeError as ApiAttributeError
 from sonarr.exceptions import ApiException as ApiException
+from sonarr.exceptions import BadRequestException as BadRequestException
+from sonarr.exceptions import NotFoundException as NotFoundException
+from sonarr.exceptions import UnauthorizedException as UnauthorizedException
+from sonarr.exceptions import ForbiddenException as ForbiddenException
+from sonarr.exceptions import ServiceException as ServiceException
+from sonarr.exceptions import ConflictException as ConflictException
+from sonarr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from sonarr.models.add_series_options import AddSeriesOptions as AddSeriesOptions
